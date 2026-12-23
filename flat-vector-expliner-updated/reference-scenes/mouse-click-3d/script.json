@@ -1,0 +1,57 @@
+{
+  "title": "What Happens Inside Your PC When You Click a Mouse?",
+  "series": "How Things Compute",
+  "aspect": "9:16",
+  "sections": 7,
+  "voice": "am_michael",
+  "speed": 1.14,
+  "lead": 0.20,
+  "gap": 0.20,
+  "outro": 0.85,
+  "music": "bed",
+  "sources": [
+    "USB Implementers Forum (USB-IF) HID Specification 1.11: mouse microswitch contact closure is debounced by the mouse MCU and packaged as a USB HID report polled over D+/D- by the host controller.",
+    "Intel xHCI (eXtensible Host Controller Interface) Specification: USB host controller receives the interrupt transfer, writes report data via DMA to system memory (RAM), and raises an interrupt for the CPU.",
+    "Microsoft Windows / Linux Input Subsystem Architecture: OS kernel HID driver reads the event, queues it to the windowing system, dispatches it to the target application, and triggers GPU framebuffer redraw to the display."
+  ],
+  "lines": [
+    {
+      "text": "Ever wondered what actually happens inside your PC when you click your mouse?",
+      "caps": "EVER *WONDERED | WHAT *ACTUALLY | *HAPPENS | INSIDE YOUR *PC | WHEN YOU *CLICK | YOUR *MOUSE?"
+    },
+    {
+      "text": "Inside, a tiny switch detects your click and sends an electrical signal.",
+      "caps": "*INSIDE | A TINY *SWITCH | DETECTS YOUR *CLICK | AND *SENDS | AN *ELECTRICAL | *SIGNAL"
+    },
+    {
+      "text": "That signal travels through USB to your computer.",
+      "caps": "THAT *SIGNAL | *TRAVELS | THROUGH *USB | TO YOUR *COMPUTER"
+    },
+    {
+      "text": "Your USB controller receives it and passes the input to the system.",
+      "caps": "YOUR *USB | *CONTROLLER | *RECEIVES IT | AND *PASSES | THE *INPUT | TO THE *SYSTEM"
+    },
+    {
+      "text": "The operating system processes the click and tells the right app what happened.",
+      "caps": "THE *OPERATING | *SYSTEM | *PROCESSES | THE *CLICK | AND *TELLS | THE *RIGHT APP | WHAT *HAPPENED"
+    },
+    {
+      "text": "Then the screen updates, and your cursor reacts.",
+      "caps": "THEN THE *SCREEN | *UPDATES | AND YOUR *CURSOR | *REACTS"
+    },
+    {
+      "text": "One tiny click.",
+      "caps": "ONE *TINY | *CLICK",
+      "gap": 0.14
+    },
+    {
+      "text": "An entire computer working together.",
+      "caps": "AN *ENTIRE | *COMPUTER | WORKING *TOGETHER",
+      "gap": 0.22
+    },
+    {
+      "text": "Follow HowThingsCompute to see what happens inside technology.",
+      "caps": "FOLLOW *HOWTHINGSCOMPUTE | TO *SEE | WHAT *HAPPENS | INSIDE *TECHNOLOGY"
+    }
+  ]
+}

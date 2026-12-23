@@ -1,0 +1,49 @@
+{
+  "title": "How Do Wireless Earbuds Receive Music Without Wires?",
+  "series": "How Things Compute",
+  "mode": "HYBRID_3D_EXPLODED_VIEW",
+  "continuousJourney": true,
+  "aspect": "9:16",
+  "sections": 7,
+  "voice": "am_michael",
+  "speed": 0.96,
+  "lead": 0.30,
+  "gap": 0.55,
+  "outro": 1.80,
+  "music": "bed",
+  "sources": [
+    "Bluetooth A2DP (Advanced Audio Distribution Profile): streams compressed stereo audio (codecs such as SBC, AAC, aptX, or LDAC) packaged into digital data packets from a source phone to wireless earbuds.",
+    "2.4 GHz ISM Band & FHSS: Bluetooth radio transmits across 2.402-2.480 GHz using 79 channels with Frequency-Hopping Spread Spectrum (up to 1,600 hops/s) to resist interference while remaining unlicensed worldwide.",
+    "Earbud SoC / DAC & Dynamic Driver: the earbud antenna receives RF waves, its Bluetooth chip demodulates, decodes, and converts packets via a DAC into an analog current driving a voice coil suspended inside a permanent magnet (Lorentz force), flexing a thin diaphragm to create acoustic pressure waves."
+  ],
+  "lines": [
+    {
+      "text": "Your phone sends music into the air, but how do your earbuds actually hear it?",
+      "caps": "YOUR *PHONE | SENDS *MUSIC | INTO THE *AIR | BUT *HOW | DO YOUR *EARBUDS | ACTUALLY *HEAR IT"
+    },
+    {
+      "text": "First, your phone turns digital music into tiny chunks of data, ready to travel wirelessly.",
+      "caps": "FIRST YOUR *PHONE | TURNS *DIGITAL | *MUSIC | INTO *TINY | *CHUNKS | OF *DATA | READY TO *TRAVEL | *WIRELESSLY"
+    },
+    {
+      "text": "Then Bluetooth sends that information using radio waves. Invisible signals, flying through the air!",
+      "caps": "THEN *BLUETOOTH | SENDS *THAT | *INFORMATION | USING *RADIO | *WAVES | INVISIBLE *SIGNALS | FLYING *THROUGH | THE *AIR"
+    },
+    {
+      "text": "Inside each earbud, a tiny Bluetooth chip receives the signal and reconstructs the audio.",
+      "caps": "INSIDE EACH *EARBUD | A *TINY | *BLUETOOTH | *CHIP | *RECEIVES | THE *SIGNAL | AND *RECONSTRUCTS | THE *AUDIO"
+    },
+    {
+      "text": "That signal drives a tiny speaker, moving its diaphragm back and forth to create sound!",
+      "caps": "THAT *SIGNAL | DRIVES A *TINY | *SPEAKER | MOVING ITS *DIAPHRAGM | *BACK | AND *FORTH | TO CREATE *SOUND"
+    },
+    {
+      "text": "Those vibrations push the air, and your ears turn them into the music you recognize!",
+      "caps": "THOSE *VIBRATIONS | PUSH THE *AIR | AND YOUR *EARS | *TURN THEM | INTO THE *MUSIC | YOU *RECOGNIZE"
+    },
+    {
+      "text": "No wires. Just radio waves, tiny electronics, and a speaker small enough to fit in your ear!",
+      "caps": "NO *WIRES | JUST *RADIO | *WAVES | TINY *ELECTRONICS | AND A *SPEAKER | SMALL *ENOUGH | TO *FIT | IN YOUR *EAR"
+    }
+  ]
+}

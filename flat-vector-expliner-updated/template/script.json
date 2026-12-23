@@ -1,0 +1,22 @@
+{
+  "title": "Starter Explainer Template",
+  "aspect": "9:16",
+  "sections": 2,
+  "voice": "am_michael",
+  "speed": 1.23,
+  "lead": 0.18,
+  "outro": 0.35,
+  "gap": 0.12,
+  "music": "bed",
+  "sources": [],
+  "lines": [
+    {
+      "text": "How does your data stay hidden online?",
+      "caps": "HOW *DOES DATA | STAY *HIDDEN?"
+    },
+    {
+      "text": "Two mathematical keys lock every packet.",
+      "caps": "TWO *MATH KEYS | LOCK *EVERY PACKET"
+    }
+  ]
+}

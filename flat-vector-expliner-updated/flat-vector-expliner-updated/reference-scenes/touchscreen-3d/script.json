@@ -1,0 +1,57 @@
+{
+  "title": "How Touchscreens Know Exactly Where Your Finger Is",
+  "series": "How Things Compute",
+  "mode": "HYBRID_3D_EXPLODED_VIEW",
+  "continuousJourney": true,
+  "aspect": "9:16",
+  "sections": 6,
+  "voice": "am_michael",
+  "speed": 1.06,
+  "lead": 0.22,
+  "gap": 0.22,
+  "outro": 0.95,
+  "music": "bed",
+  "sources": [
+    "Projected Capacitive (PCAP) Mutual Capacitance Architecture: orthogonal Indium Tin Oxide (ITO) transmit (TX) and receive (RX) electrodes form capacitors at each intersection; typical physical pitch is ~4-5 mm.",
+    "Capacitive Touch Disturbance: a conductive human finger approaching an intersection shunts part of the fringing electric field, reducing local mutual capacitance (Delta-C) across neighboring nodes.",
+    "Centroid Interpolation (Analog Devices / Controller Architecture): sequential matrix scanning builds a 2D Delta-C heatmap, and a weighted average (sum(x_i * Delta-C_i) / sum(Delta-C_i)) resolves sub-grid X and Y coordinates and supports true multi-touch."
+  ],
+  "lines": [
+    {
+      "text": "Your phone can detect exactly where your finger is, even when you're touching invisible points between pixels.",
+      "caps": "YOUR *PHONE | CAN *DETECT | *EXACTLY | WHERE YOUR *FINGER IS | *EVEN BETWEEN | INVISIBLE *PIXELS"
+    },
+    {
+      "text": "Because beneath that glass is a hidden grid of incredibly thin, transparent electrical sensors.",
+      "caps": "BENEATH THAT *GLASS | IS A *HIDDEN GRID | OF *THIN | *TRANSPARENT | ELECTRICAL *SENSORS"
+    },
+    {
+      "text": "These lines create tiny electrical interactions.",
+      "caps": "THESE *LINES | CREATE *TINY | ELECTRICAL *INTERACTIONS"
+    },
+    {
+      "text": "But when your conductive finger gets close, it disturbs the electric field, changing the capacitance around that spot.",
+      "caps": "WHEN YOUR *CONDUCTIVE | *FINGER | GETS *CLOSE | IT *DISTURBS | THE *ELECTRIC FIELD | CHANGING *CAPACITANCE | AROUND THAT *SPOT"
+    },
+    {
+      "text": "The touchscreen controller scans the grid, measures these tiny changes, and builds a map.",
+      "caps": "THE *CONTROLLER | *SCANS THE GRID | MEASURES *TINY | *CHANGES | AND BUILDS A *MAP"
+    },
+    {
+      "text": "By comparing neighboring signals, it estimates your finger's exact X and Y coordinates.",
+      "caps": "BY *COMPARING | *NEIGHBORING | *SIGNALS | IT *ESTIMATES | *EXACT X | AND Y *COORDINATES"
+    },
+    {
+      "text": "And it repeats this process continuously, tracking your finger as you swipe, tap, or pinch to zoom.",
+      "caps": "IT *REPEATS | *CONTINUOUSLY | *SWIPE | *TAP | OR *PINCH | TO *ZOOM"
+    },
+    {
+      "text": "All without a single mechanical button.",
+      "caps": "ALL *WITHOUT | A *SINGLE | MECHANICAL *BUTTON"
+    },
+    {
+      "text": "Follow HowThingsCompute to understand the technology hiding in everyday life.",
+      "caps": "FOLLOW *HOWTHINGSCOMPUTE | TO *UNDERSTAND | *TECHNOLOGY | IN *EVERYDAY LIFE"
+    }
+  ]
+}

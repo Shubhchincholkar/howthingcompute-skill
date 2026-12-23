@@ -1,0 +1,12 @@
+{
+  "name": "flat-vector-explainer",
+  "displayName": "Flat Vector Explainer",
+  "description": "Create narrated flat-vector 2D and hybrid 2D+3D exploded-view explainer videos (9:16 vertical Shorts or 16:9 horizontal YouTube) with locally bundled Three.js, continuous Catmull-Rom camera journeys, Kokoro am_michael voice, Whisper word-synced captions, fact verification, and headless Chrome MP4 rendering.",
+  "version": "2.0.0",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "/flat-vector-explainer Verify this script, strengthen the hook, and render a 9:16 vertical Short in 6 sections",
+    "/flat-vector-explainer Make a HYBRID_3D_EXPLODED_VIEW Short explaining what happens inside a CPU when you run a program",
+    "/flat-vector-explainer Build a continuous camera journey inside an SSD when you save a file"
+  ]
+}
